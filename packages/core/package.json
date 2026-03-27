@@ -42,7 +42,7 @@
     "@allurereport/reader-api": "workspace:*",
     "@allurereport/service": "workspace:*",
     "@allurereport/summary": "workspace:*",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "markdown-it": "^14.1.0",
     "node-stream-zip": "^1.15.0",
     "p-limit": "^7.2.0",
